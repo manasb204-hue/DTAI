@@ -140,12 +140,12 @@ Add screenshots to the `docs/` folder and link them here.
 
 ## Project links
 
-| Resource | Link |
+| Resource | Roll No. | Drive Link |
 | --- | --- |
-| Manas Bhardwaj | 2026BTech028 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms
-| Govind Sharma | 2026Btech023 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms
-| Akshara Khandal | 2026BTech005 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms
-| Kanishka Sharama | 2026BTech024 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms
+| Manas Bhardwaj | 2026BTech028 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms |
+| Govind Sharma | 2026Btech023 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms |
+| Akshara Khandal | 2026BTech005 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms |
+| Kanishka Sharama | 2026BTech024 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms |
 
 ## References
 
