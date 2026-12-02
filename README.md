@@ -126,14 +126,14 @@ Add screenshots to the `docs/` folder and link them here.
 
 ## Team
 
-**DTAI Group Project, Group No. 1**
+**DTAI Group Project, Group No. 5**
 
 | Name | Roll No. |
 | --- | --- |
-| Manas Bhardwaj | 023 |
-| Govind Sharma | 028 |
-| Akshara Khandal | 005 |
-| Kanishka Sharama | 024 |
+| Manas Bhardwaj | 2026BTech028 |
+| Govind Sharma | 2026Btech023 |
+| Akshara Khandal | 026BTech005 |
+| Kanishka Sharama | 2026BTech024 |
 
 **Course Instructor:** Dr. Devisha Arunadevi Tiwari (Section A & C)
 **University:** JK Lakshmipat University
@@ -142,10 +142,10 @@ Add screenshots to the `docs/` folder and link them here.
 
 | Resource | Link |
 | --- | --- |
-| Manas Bhardwaj | 023 | 
-| Govind Sharma | 028 |
-| Akshara Khandal | 005 |
-| Kanishka Sharama | 024 |
+| Manas Bhardwaj | 2026BTech028 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms
+| Govind Sharma | 2026Btech023 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms
+| Akshara Khandal | 2026BTech005 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms
+| Kanishka Sharama | 2026BTech024 | https://drive.google.com/drive/folders/1suqBWluUp6IzqHWHDqU6-d1o_Mqg3Gms
 
 ## References
 
